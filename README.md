@@ -1,5 +1,7 @@
 # SeedTopic MCP Server (`v0.1.0`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pocketaigc-seedtopic-mcp-ca79c0cb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pocketaigc-seedtopic-mcp-ca79c0cb)
+
 **Official zero-dependency Python 3.10+ Model Context Protocol (MCP) server for AI agents** — preview subreddit rules, run 3-tier deletion-risk checks, and manage compliant Reddit posts, comments, and original-poster (OP) follow-up replies via the public **SeedTopic Customer REST API v1** (`https://seedtopic.com/api/client/v1/*`).
 
 **SeedTopic 官方零依赖 MCP 服务器（Python 3.10+ 原生标准库，JSON-RPC 2.0 over stdio）** —— 让 **Claude Desktop、Cursor、Codex CLI、Antigravity** 及任何标准 MCP 客户端通过公开的 SeedTopic 客户 REST API v1（`https://seedtopic.com/api/client/v1/*`）安全、幂等地完成 Subreddit 版规与三档删除风险预检，以及合规 Reddit 发帖、评论与 OP 原号追评管理。
